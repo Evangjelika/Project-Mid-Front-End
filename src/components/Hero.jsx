@@ -8,10 +8,14 @@ const Hero = () => {
           src="/profile.jpg"
           alt="Profile"
           loading="lazy"
-          className="w-28 h-28 sm:w-36 sm:h-36 md:w-44 md:h-44 rounded-full mx-auto mb-6 shadow-lg shadow-pink-200 object-cover border-2 border-white"
+          className="w-32 h-32 max-w-[8rem] max-h-[8rem]
+                     sm:w-36 sm:h-36 sm:max-w-[9rem] sm:max-h-[9rem]
+                     md:w-40 md:h-40 md:max-w-[10rem] md:max-h-[10rem]
+                     rounded-full mx-auto mb-6 shadow-md shadow-pink-200
+                     object-cover border-2 border-white"
         />
         <h2 className="text-4xl font-bold text-gray-800 md:text-5xl">
-          Hi, I'm <span className="text-pink-600">Alex Johnson</span>
+          Hi, I'm <span className="text-pink-600">Pietersz Evangjelika</span>
         </h2>
         <p className="text-lg text-gray-600 mt-4">
           Web Developer / System Information Student

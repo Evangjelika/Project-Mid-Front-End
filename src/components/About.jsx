@@ -20,7 +20,7 @@ const About = () => {
               Passionate Developer & Tech Enthusiast
             </h3>
             <p className="text-gray-600 mb-4">
-              Hello! I'm Alex Johnson, a System Information student with a deep interest in web development. Mahasiswa yang tertarik pada pengembangan aplikasi web dan teknologi digital.
+              Hello! I'm Pietersz Evangjelika, a System Information student with a deep interest in web development. Mahasiswa yang tertarik pada pengembangan aplikasi web dan teknologi digital.
             </p>
             <p className="text-gray-600">
               My journey in tech started with a curiosity for how things work, and it has grown into a passion for building digital solutions. I'm always eager to learn new technologies and improve my skills.

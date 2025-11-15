@@ -7,7 +7,7 @@ const Hero = () => {
         <img
           src="/IMG_2888 2.JPG"
           alt="Profile"
-          className="w-48 h-48 mx-auto mb-6 shadow-pink border-4 border-white"
+          className="w-48 h-48 rounded-full mx-auto mb-6 shadow-pink border-4 border-white"
         />
         <h2 className="text-4xl font-bold text-gray-800 md:text-5xl">
           Hi, I'm <span className="text-pink-600">Evangeline</span>

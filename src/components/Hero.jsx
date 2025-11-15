@@ -5,12 +5,13 @@ const Hero = () => {
     <section id="hero" className="py-20 bg-gradient-to-b from-pink-100 to-pink-50">
       <div className="container mx-auto px-6 text-center">
         <img
-          src="/IMG_2888 2.JPG"
+          src="/profile.jpg"
           alt="Profile"
-          className="w-48 h-48 rounded-full mx-auto mb-6 shadow-pink border-4 border-white"
+          loading="lazy"
+          className="w-28 h-28 sm:w-36 sm:h-36 md:w-44 md:h-44 rounded-full mx-auto mb-6 shadow-lg shadow-pink-200 object-cover border-2 border-white"
         />
         <h2 className="text-4xl font-bold text-gray-800 md:text-5xl">
-          Hi, I'm <span className="text-pink-600">Evangeline</span>
+          Hi, I'm <span className="text-pink-600">Alex Johnson</span>
         </h2>
         <p className="text-lg text-gray-600 mt-4">
           Web Developer / System Information Student

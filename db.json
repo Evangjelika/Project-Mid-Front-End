@@ -1,0 +1,12 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Pink Portfolio",
+      "description": "Website pribadi bertema pink modern.",
+      "image": "pink-portfolio.jpg",
+      "github": "https://github.com/example",
+      "demo": "https://example.com"
+    }
+  ]
+}

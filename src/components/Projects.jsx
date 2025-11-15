@@ -8,7 +8,7 @@ const Projects = () => {
   useEffect(() => {
     const fetchProjects = async () => {
       try {
-        const response = await axios.get('http://localhost:3001/projects');
+  const response = await axios.get('http://localhost:3002/projects');
         setProjects(response.data);
       } catch (err) {
         setError('Failed to fetch projects. Make sure the JSON server is running.');

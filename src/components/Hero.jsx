@@ -24,7 +24,7 @@ const Hero = () => {
           href="#contact"
           className="mt-8 inline-block bg-pink-500 text-white font-bold py-3 px-8 rounded-full hover:bg-pink-600 transition-transform transform hover:scale-105"
         >
-          Get In Touch
+          
         </a>
       </div>
     </section>

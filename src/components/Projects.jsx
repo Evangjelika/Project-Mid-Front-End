@@ -23,7 +23,7 @@ const Projects = () => {
     <section id="projects" className="py-20 bg-white">
       <div className="container mx-auto px-6">
         <h2 className="text-3xl font-bold text-center text-gray-800 mb-12">
-          My Projects
+         
         </h2>
         {error && <p className="text-center text-red-500">{error}</p>}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -32,11 +32,8 @@ const Projects = () => {
               key={project.id}
               className="bg-pink-50 shadow-lg rounded-xl overflow-hidden transform hover:-translate-y-2 transition-transform duration-300"
             >
-              <img
-                src={project.image || 'https://via.placeholder.com/400x250/fde2e4/db2777?text=Project'}
-                alt={project.title}
-                className="w-full h-56 object-cover"
-              />
+              
+              
               <div className="p-6">
                 <h3 className="text-xl font-bold text-gray-800 mb-2">
                   {project.title}
